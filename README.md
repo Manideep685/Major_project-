@@ -8,16 +8,17 @@ The main objective is to identify customer churn patterns, understand important 
 
 ## Dataset Information
 
-- **Dataset:** Churn_Modelling.csv
+- **Dataset:** G. Manideep - Churn_Modelling.csv
 - **Total Records:** 10,000
 - **Original Features:** 14
 - **Target Variable:** Exited
 
 ### Target Variable
+
 - `0` – Customer stays with the company.
 - `1` – Customer leaves the company.
 
-The dataset contains customer details such as age, credit score, geography, gender, balance, tenure, number of products, and estimated salary.
+The dataset contains customer details such as credit score, geography, gender, age, tenure, balance, number of products, active membership and estimated salary.
 
 ## Technologies Used
 
@@ -36,7 +37,7 @@ The dataset contains customer details such as age, credit score, geography, gend
 
 ### 1. Data Understanding
 - Loaded and explored the dataset.
-- Checked dataset dimensions, data types, and statistical information.
+- Checked dataset dimensions, data types and statistical information.
 - Identified the target variable.
 
 ### 2. Data Cleaning and Wrangling
@@ -46,7 +47,9 @@ The dataset contains customer details such as age, credit score, geography, gend
 - Identified outliers using the IQR method.
 
 ### 3. Exploratory Data Analysis (EDA)
+
 Created 15 visualizations to understand customer behaviour and churn patterns, including:
+
 - Count plots
 - Box plots
 - Scatter plots
@@ -55,15 +58,17 @@ Created 15 visualizations to understand customer behaviour and churn patterns, i
 - Pair plot
 
 ### 4. Hypothesis Testing
+
 Performed three statistical tests:
 
 - Age and customer churn – Independent Samples T-test.
 - Active membership and customer churn – Chi-Square test.
 - Geography and customer churn – Chi-Square test.
 
-The results showed statistically significant relationships or differences in all three tests.
+The results showed statistically significant differences or relationships in all three tests.
 
 ### 5. Feature Engineering and Preprocessing
+
 - Separated input features and target variable.
 - Applied feature selection using SelectKBest and Mutual Information.
 - Applied StandardScaler to selected numerical features.
@@ -80,13 +85,14 @@ Implemented and evaluated the following classification algorithms:
 3. Random Forest Classifier
 
 Also performed:
+
 - Cross-validation
 - Hyperparameter tuning using GridSearchCV
-- Model evaluation using Accuracy, Precision, Recall, and F1-score.
+- Model evaluation using Accuracy, Precision, Recall and F1-score.
 
 ### 7. Model Evaluation
 
-The Random Forest model achieved the following reported baseline results:
+The baseline Random Forest model achieved the following reported results:
 
 | Evaluation Metric | Score |
 |---|---:|
@@ -99,69 +105,71 @@ Random Forest performed better than the baseline Decision Tree model based on th
 
 ### 8. Model Saving and Loading
 
-Used Python's Pickle module to save and load the trained model.
+Used Python's Pickle module to save and load the trained machine learning model.
 
-Model file: `customer_churn_model.pkl`
+**Model File:** `customer_churn_model.pkl`
 
 ## Key Findings
 
 - Customer age is significantly associated with churn.
-- Active membership has a significant relationship with customer retention.
-- Customer churn patterns differ across geographical locations.
+- Active membership has a significant relationship with customer churn.
+- Churn patterns differ across geographical locations.
 - SMOTE was used to balance the training dataset.
-- Random Forest achieved 81.45% baseline accuracy.
+- The baseline Random Forest model achieved 81.45% accuracy.
 
 ## Project Structure
 
 ```text
-Customer-Churn-Prediction/
+project_sysintelli/
 │
-├── Churn_Modelling.csv
-├── Major_Project.ipynb
 ├── customer_churn_model.pkl
+├── G. Manideep - Churn_Modelling.csv
+├── Project_Sysintelli.ipynb
 └── README.md
 ```
 
 ## How to Run the Project
 
-1. Clone the repository:
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Manideep685/customer-churn-prediction.git
+git clone https://github.com/Manideep685/project_sysintelli.git
 ```
 
-2. Navigate to the project folder:
+### 2. Navigate to the Project Folder
 
 ```bash
-cd customer-churn-prediction
+cd project_sysintelli
 ```
 
-3. Install the required libraries:
+### 3. Install Required Libraries
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn scipy nltk
 ```
 
-4. Open Jupyter Notebook:
+### 4. Open Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-5. Open the project notebook and run the cells.
+### 5. Run the Project
+
+Open `Project_Sysintelli.ipynb` and execute the notebook cells in order.
 
 ## Future Improvements
 
 - Improve model performance through additional feature engineering.
 - Experiment with advanced classification algorithms.
-- Develop a web application for real-time customer churn prediction.
+- Develop a web application for customer churn prediction.
 - Test the model with additional customer records.
 
 ## Conclusion
 
-This project demonstrates how Machine Learning can be used to analyse customer behaviour and predict customer churn. Through data preprocessing, exploratory data analysis, hypothesis testing, feature selection, and classification algorithms, I developed a customer churn prediction model.
+This project demonstrates how Machine Learning can be used to analyse customer behaviour and predict customer churn. Through data preprocessing, exploratory data analysis, hypothesis testing, feature selection and classification algorithms, I developed a customer churn prediction model.
 
-The project helped me gain practical experience in Python, data analysis, statistical testing, and Machine Learning model development.
+The project helped me gain practical experience in Python, data analysis, statistical testing and Machine Learning model development.
 
 ## Author
 
